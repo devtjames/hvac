@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc></url>
+  <url><loc>https://example.com/about.html</loc></url>
+  <url><loc>https://example.com/services/ac-repair.html</loc></url>
+  <url><loc>https://example.com/services/ac-installation.html</loc></url>
+  <url><loc>https://example.com/services/heating-services.html</loc></url>
+  <url><loc>https://example.com/services/furnace-repair.html</loc></url>
+  <url><loc>https://example.com/services/indoor-air-quality.html</loc></url>
+  <url><loc>https://example.com/services/commercial-hvac.html</loc></url>
+  <url><loc>https://example.com/services/emergency-services.html</loc></url>
+  <url><loc>https://example.com/financing.html</loc></url>
+  <url><loc>https://example.com/membership-plans.html</loc></url>
+  <url><loc>https://example.com/reviews.html</loc></url>
+  <url><loc>https://example.com/blog.html</loc></url>
+  <url><loc>https://example.com/service-areas.html</loc></url>
+  <url><loc>https://example.com/service-areas/austin-tx.html</loc></url>
+  <url><loc>https://example.com/service-areas/round-rock-tx.html</loc></url>
+  <url><loc>https://example.com/service-areas/cedar-park-tx.html</loc></url>
+  <url><loc>https://example.com/contact.html</loc></url>
+</urlset>
